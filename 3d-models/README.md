@@ -20,10 +20,12 @@ STLファイルは `stl/` に格納しています。
 - `zen-topplate-flat-right-v1.3.stl`
 - `zen-trackball-adapter-flatl-v1.3.stl`
 - `zen-trackball-cover-v1.3.stl`
-- `zen-trackball-parts-PAW3222-v1.3.stl`
-- `zen-trackball-parts-PMW3610-v1.3.stl`
+- `zen-trackball-parts-PAW3222-v1.4.stl`
+- `zen-trackball-parts-PMW3610-v1.4.stl`
 - `zen-trackpad-cover-v1.0.stl`
 - `zen-trackpad-top-cover-v1.0.stl`
+
+トラックボール用パーツの v1.4 では、Shakupan さんの重玉でカーソルが動かない問題に対応するため、v1.3 から高さを約 1 mm 下げました。v1.3 は `stl/old/` にあります。
 
 旧版・移行前のSTLファイルは `stl/old/` に格納しています。
 
